@@ -1,5 +1,3 @@
-# c-scientific-calculator
-scientific calculator written in C supporting arithmetic and trigonometric expressions, degree/radian mode switching, ans memory, and calculation history.
 # Advanced CLI Calculator in C
 
 A command-line scientific calculator written in C (`calculator.c`) that evaluates mathematical expressions and tracks calculation history.
@@ -16,3 +14,4 @@ A command-line scientific calculator written in C (`calculator.c`) that evaluate
 ```powershell
 gcc calculator.c -lm -o calc.exe
 .\calc.exe
+'''
